@@ -1,0 +1,4 @@
+split,session,n_subjects,n_rows
+train,1,54,9072
+val,1,54,1728
+test,2,54,10800

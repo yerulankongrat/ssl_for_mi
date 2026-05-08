@@ -1,0 +1,69 @@
+{
+  "protocol": "inter_session",
+  "data_root": "/Users/yerulan/Desktop/bci/project/openbmi_preprocessed_base",
+  "split_root": "/Users/yerulan/Desktop/bci/project/splits",
+  "base_fs": 200,
+  "target_fs": 200,
+  "downsample_factor": 1,
+  "in_channels": 9,
+  "trial_len": 600,
+  "channels": [
+    "C3",
+    "C1",
+    "Cz",
+    "C2",
+    "C4",
+    "FC3",
+    "FC4",
+    "CP3",
+    "CP4"
+  ],
+  "num_classes": 2,
+  "split_summary": {
+    "train": {
+      "rows": 9072,
+      "subjects": 54,
+      "sessions": {
+        "1": 9072
+      },
+      "labels": {
+        "0": 4536,
+        "1": 4536
+      },
+      "split_in_file": {
+        "test": 4536,
+        "train": 4536
+      }
+    },
+    "val": {
+      "rows": 1728,
+      "subjects": 54,
+      "sessions": {
+        "1": 1728
+      },
+      "labels": {
+        "0": 864,
+        "1": 864
+      },
+      "split_in_file": {
+        "test": 864,
+        "train": 864
+      }
+    },
+    "test": {
+      "rows": 10800,
+      "subjects": 54,
+      "sessions": {
+        "2": 10800
+      },
+      "labels": {
+        "0": 5400,
+        "1": 5400
+      },
+      "split_in_file": {
+        "test": 5400,
+        "train": 5400
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+protocol,encoder,objective,embed_dim,pretrain_lr,temperature,mask_ratio,ssl_epoch,ssl_val_loss,val_accuracy,test_accuracy,test_kappa,test_f1_macro,checkpoint_dir
+inter_session,cnn,contrastive,64,0.001,0.2,,14,2.225099733897618,0.6018518518518519,0.5931481481481482,0.1862962962962963,0.5931028117639032,results/checkpoints/inter_session__cnn__contrastive
+inter_session,cnn,masked,128,0.0003,,0.25,20,0.15000566095113754,0.6041666666666667,0.5973148148148149,0.1946296296296296,0.5972675496869656,results/checkpoints/inter_session__cnn__masked
+inter_session,transformer,contrastive,128,0.0003,0.1,,20,0.9472734034061432,0.6076388888888888,0.5953703703703703,0.1907407407407407,0.5953594911468127,results/checkpoints/inter_session__transformer__contrastive
+inter_session,transformer,masked,64,0.0003,,0.4,19,0.1860234641603061,0.5989583333333333,0.5974999999999999,0.1949999999999999,0.596207611640821,results/checkpoints/inter_session__transformer__masked
+inter_subject,cnn,contrastive,128,0.001,0.2,,19,2.6849321842193605,0.5778125000000001,0.569375,0.13875,0.5689870883795416,results/checkpoints/inter_subject__cnn__contrastive
+inter_subject,cnn,masked,128,0.0003,,0.4,15,0.2011391055583954,0.5790625,0.5625,0.125,0.5595018595314358,results/checkpoints/inter_subject__cnn__masked
+inter_subject,transformer,contrastive,128,0.001,0.2,,20,2.5930681133270266,0.5846875,0.568125,0.1362499999999999,0.5672967789910375,results/checkpoints/inter_subject__transformer__contrastive
+inter_subject,transformer,masked,64,0.001,,0.25,19,0.19691699177026747,0.575625,0.5700000000000001,0.14,0.5675266239457775,results/checkpoints/inter_subject__transformer__masked

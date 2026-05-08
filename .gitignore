@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Full local dataset should not be committed.
+data/openbmi_preprocessed_base/
+data/raw/
+data/tmp/
+
+# Scratch/generated outputs. Curated files under results/ are kept.
+grid_results*/
+results/tmp/
+results/smoke*/
+results/**/__pycache__/
+
+# Python/editor tooling caches.
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/

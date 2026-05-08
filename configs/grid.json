@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "protocols": ["inter_subject", "inter_session"],
+  "encoders": ["cnn", "transformer"],
+  "objectives": ["contrastive", "masked"],
+  "embed_dims": [64, 128],
+  "batch_sizes": [128],
+  "pretrain_lrs": [0.001, 0.0003],
+  "downstream_lrs": [0.001],
+  "weight_decays": [0.0001],
+  "temperatures": [0.1, 0.2],
+  "mask_ratios": [0.25, 0.4],
+  "pretrain_epochs": 20,
+  "downstream_epochs": 20,
+  "selection_metric": "validation balanced accuracy"
+}
